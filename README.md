@@ -244,7 +244,7 @@ Potential areas for further development include:
 - Enhanced dashboard functionality.
 - Improved data processing and performance.
 
-## 🌍 Our Vision
+## 🌍 The Vision
 
 Agriculture is driven by information, patterns and decisions.
 
